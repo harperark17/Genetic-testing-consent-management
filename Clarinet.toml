@@ -5,8 +5,8 @@ authors = []
 telemetry = false
 cache_dir = "./.cache"
 
-# [contracts.counter]
-# path = "contracts/counter.clar"
+[contracts.genetic-consent-manager]
+path = "contracts/genetic-consent-manager.clar"
 
 [repl.analysis]
 passes = ["check_checker"]
